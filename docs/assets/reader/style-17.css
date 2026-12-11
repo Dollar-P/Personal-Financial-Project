@@ -1,0 +1,82 @@
+
+/* V3 readability patch (2026-11-07)
+   Applies ONLY to the Chapter 4, 5, 7, 8 code excerpts and the image gallery in
+   Chapter 5 / Section 03. Research text, code strings and image assets are unchanged. */
+
+/* Chapter-level generic `code` selectors were overriding the inherited light text
+   colour on dark code panels. Set the colour on the code node itself. */
+.tu-ch4 .tu-codebox pre,
+.tu-ch4 .tu-codebox pre code,
+.tu-ch5 .tu-codebox pre,
+.tu-ch5 .tu-codebox pre code,
+.tu-ch7 .tu-codebox pre,
+.tu-ch7 .tu-codebox pre code,
+.tu-ch8 .tu-codebox pre,
+.tu-ch8 .tu-codebox pre code {
+  color: #f1fff5 !important;
+  -webkit-text-fill-color: #f1fff5 !important;
+  background-color: transparent !important;
+  opacity: 1 !important;
+}
+.tu-ch4 .tu-codebox pre code *,
+.tu-ch5 .tu-codebox pre code *,
+.tu-ch7 .tu-codebox pre code *,
+.tu-ch8 .tu-codebox pre code * {
+  color: inherit !important;
+  -webkit-text-fill-color: inherit !important;
+}
+
+/* Avoid stretching a short, wide chart beside a much taller portrait-format
+   chart. Each evidence figure now occupies its own full-width reading row. */
+#ch5-lesson-roles > .tu-figure-grid {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  align-items: start !important;
+  gap: 20px !important;
+  margin: 22px 0 25px !important;
+}
+#ch5-lesson-roles > .tu-figure-grid > figure.tu-figure {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-width: 0;
+  margin: 0 !important;
+  padding: 18px 20px 14px !important;
+  box-shadow: 0 2px 16px rgba(24, 58, 43, .035);
+}
+#ch5-lesson-roles > .tu-figure-grid > figure.tu-figure::before {
+  display: block;
+  margin: 0 0 12px;
+  color: var(--accent, #126044);
+  font: 750 11px/1.5 ui-monospace, SFMono-Regular, Consolas, monospace;
+  letter-spacing: .08em;
+}
+#ch5-lesson-roles > .tu-figure-grid > figure.tu-figure:first-child::before {
+  content: "01 · GLOBAL DISTRIBUTIONS";
+}
+#ch5-lesson-roles > .tu-figure-grid > figure.tu-figure:nth-child(2)::before {
+  content: "02 · DISTRIBUTIONS BY PERIOD";
+}
+#ch5-lesson-roles > .tu-figure-grid > figure.tu-figure img {
+  display: block;
+  width: 100%;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  border-radius: 8px;
+  background: #fff;
+}
+#ch5-lesson-roles > .tu-figure-grid > figure.tu-figure:nth-child(2) img {
+  max-width: 840px !important;
+  margin-inline: auto;
+}
+#ch5-lesson-roles > .tu-figure-grid > figure.tu-figure figcaption {
+  display: grid;
+  gap: 5px;
+  padding: 14px 2px 0;
+}
+@media (max-width: 650px) {
+  #ch5-lesson-roles > .tu-figure-grid { gap: 15px !important; }
+  #ch5-lesson-roles > .tu-figure-grid > figure.tu-figure { padding: 12px 12px 14px !important; }
+}
+

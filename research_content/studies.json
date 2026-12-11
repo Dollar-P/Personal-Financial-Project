@@ -1,0 +1,601 @@
+[
+  {
+    "id": "01",
+    "area": "Market facts & behavior",
+    "theme": "Measurement",
+    "status": "Historical output",
+    "question": "What does trade-level data actually measure?",
+    "abstract": "A one-minute candle compresses thousands of events into a handful of prices. This investigation reconstructs richer market facts and expresses them as relative behavioral axes, retaining the distinction between measured activity and inferred market state.",
+    "method": [
+      [
+        "Event aggregation",
+        "Construct one-minute OHLC, VWAP, activity, size, signed flow and sequence statistics from PAXG aggTrades."
+      ],
+      [
+        "Quality and time grid",
+        "Fill the minute grid, track missing and no-trade flags, and distinguish in-bar movement from close-to-close returns."
+      ],
+      [
+        "Relative representation",
+        "In separate ETH-derived notebooks, combine measures into six axes and compare fast and slow rolling ranks."
+      ]
+    ],
+    "evidence": [
+      {
+        "title": "Bar-level facts before the full grid",
+        "kind": "Historical output",
+        "metric": "39,996 × 50",
+        "body": "Saved shape of bars_core; rows and columns before the complete time grid.",
+        "refs": [
+          [
+            "data_facts-01",
+            54
+          ]
+        ]
+      },
+      {
+        "title": "Complete one-minute grid",
+        "kind": "Historical output",
+        "metric": "40,320 × 56",
+        "body": "Saved final shape is consistent with 28 days of minute slots. The difference of 324 rows is not itself a breakdown of missing versus no-trade minutes.",
+        "refs": [
+          [
+            "data_facts-01",
+            58
+          ]
+        ]
+      },
+      {
+        "title": "Six behavioral axes",
+        "kind": "Implemented",
+        "body": "Activity, volatility, flow, persistence, concentration and impact provide a vocabulary for comparing behavior relative to history.",
+        "refs": [
+          [
+            "data_facts-02",
+            6
+          ],
+          [
+            "data_facts-02",
+            16
+          ]
+        ]
+      }
+    ],
+    "limitations": [
+      "PAXG raw trades and ETH yearly bars are excluded; the PAXG example does not generate the later ETH input tables.",
+      "Saved raw row counts differ across cells and cannot be combined as a clean single-run record.",
+      "Signed aggressor flow is a proxy, not a complete order-book or causal account."
+    ],
+    "conclusion": "The contribution is a measurement pipeline and feature vocabulary, not a demonstrated predictive signal.",
+    "next": "Regenerate the fact tables with explicit time coverage and quality checks before testing whether the axes predict future behavior.",
+    "chapters": [
+      [
+        "Trade events to facts",
+        "ch2/ch2-lesson-results"
+      ],
+      [
+        "Market axes & behavior",
+        "ch3/ch3-lesson-axes"
+      ]
+    ],
+    "notebooks": [
+      "data_facts-01",
+      "data_facts-02",
+      "data_facts-03"
+    ]
+  },
+  {
+    "id": "02",
+    "area": "Feature geometry & hypotheses",
+    "theme": "Measurement",
+    "status": "Method audit",
+    "question": "Can interpretable features explain future behavior?",
+    "abstract": "Move from feature construction to falsifiable questions. The original notebook groups descriptors by the behavior they are intended to capture, then formulates H1–H7. An audit of the outcome window changes how the historical results must be interpreted.",
+    "method": [
+      [
+        "Inspect geometry",
+        "Examine distributions, tails, nulls, autocorrelation and temporal structure before treating a feature as meaningful."
+      ],
+      [
+        "State hypotheses",
+        "Define a condition, future outcome and expected relationship for activity, volatility, flow, persistence, concentration, impact and stability."
+      ],
+      [
+        "Audit alignment",
+        "Compare the stated future-only interval with the actual shift and trailing rolling expression."
+      ]
+    ],
+    "evidence": [
+      {
+        "title": "Seven explicit hypotheses",
+        "kind": "Implemented",
+        "metric": "H1–H7",
+        "body": "The notes specify testable behavioral conditions and expected outcomes; this is evidence of test formulation, not seven confirmed relationships.",
+        "refs": [
+          [
+            "data_facts-04",
+            141
+          ],
+          [
+            "data_facts-04",
+            144
+          ],
+          [
+            "data_facts-04",
+            163
+          ]
+        ]
+      },
+      {
+        "title": "Forward-window mismatch",
+        "kind": "Method audit",
+        "metric": "59 / 60",
+        "body": "For a full window of 60 observations, shift(-1) followed by trailing rolling uses t−58 through t+1: 59 observations at or before t, rather than the intended t+1 through t+60. This affects the interpretation of H1–H6 outcomes using the helper.",
+        "refs": [
+          [
+            "data_facts-04",
+            132
+          ],
+          [
+            "data_facts-04",
+            138
+          ]
+        ]
+      }
+    ],
+    "limitations": [
+      "The historical outcome-window issue requires corrected labels and fresh evaluation.",
+      "Overlapping observations and multiple hypotheses undermine naive independence assumptions.",
+      "Feature correlations are not causal evidence."
+    ],
+    "conclusion": "The most useful result here is methodological: hypotheses must be tied to correctly timed outcomes before their apparent support can be trusted.",
+    "next": "Correct forward alignment, test boundaries on deterministic arrays, and re-run the hypothesis family under a declared temporal and multiple-testing protocol.",
+    "chapters": [
+      [
+        "Hypothesis map",
+        "ch4/ch4-lesson-hmap"
+      ],
+      [
+        "Window audit and interactive example",
+        "ch4/ch4-lesson-bug"
+      ]
+    ],
+    "notebooks": [
+      "data_facts-04"
+    ]
+  },
+  {
+    "id": "03",
+    "area": "Market microstructure & climate",
+    "theme": "Prediction",
+    "status": "Inconclusive",
+    "question": "Can market context explain when predictions work?",
+    "abstract": "Explore context as a description of market conditions rather than a direct buy/sell signal. Adaptive features lead to discrete climate combinations, a strict cross-fold eligibility test, and subsequently a continuous representation of market geometry.",
+    "method": [
+      [
+        "Feature engine",
+        "Use relative ranks, adaptive lookbacks, smoothing and event summaries to describe conditions."
+      ],
+      [
+        "Discrete climate",
+        "Combine three axes with five bins each; assess directional precision within climate states across four historical folds."
+      ],
+      [
+        "Continuous alternative",
+        "Explore robust scaling, PCA and local neighborhoods rather than hard state boundaries."
+      ]
+    ],
+    "evidence": [
+      {
+        "title": "Strict historical selection",
+        "kind": "Historical output",
+        "metric": "0 / 125",
+        "body": "No climate passed all five coverage, precision, worst-fold, Wilson-bound and FDR requirements. This rejects eligibility under this protocol, not every possible context effect.",
+        "refs": [
+          [
+            "microstructure-02",
+            226
+          ],
+          [
+            "microstructure-02",
+            227
+          ]
+        ]
+      },
+      {
+        "title": "Why selection failed",
+        "kind": "Historical output",
+        "metric": "116 / 125",
+        "body": "116 states failed sample coverage; all 125 failed the FDR criterion. Failure counts overlap and cannot be summed as unique states.",
+        "refs": [
+          [
+            "microstructure-02",
+            230
+          ],
+          [
+            "microstructure-02",
+            233
+          ]
+        ],
+        "bars": [
+          [
+            "Sample coverage",
+            116,
+            125
+          ],
+          [
+            "Median precision",
+            77,
+            125
+          ],
+          [
+            "Worst fold",
+            70,
+            125
+          ],
+          [
+            "Wilson lower bound",
+            84,
+            125
+          ],
+          [
+            "FDR coverage",
+            125,
+            125
+          ]
+        ]
+      },
+      {
+        "title": "Continuous climate remains exploratory",
+        "kind": "Method audit",
+        "body": "The final R1 barrier helper uses a trailing window after shift(-1), and local expectation fits and queries the same X. The resulting map is an in-sample diagnostic, not validated forward predictive quality.",
+        "refs": [
+          [
+            "microstructure-03",
+            114
+          ],
+          [
+            "microstructure-03",
+            117
+          ]
+        ]
+      }
+    ],
+    "figure": {
+      "id": "microstructure-02-233-1",
+      "caption": "Archived histogram of across-state median Precision@Top10. A high median alone does not meet all eligibility requirements; only states with defined medians are plotted."
+    },
+    "limitations": [
+      "Small subgroup samples, many candidates and limited folds complicate selection.",
+      "Continuous maps do not establish improvement over discrete climates; preprocessing and neighborhood timing need audit.",
+      "Historical labels, thresholds and intermediate data require regeneration."
+    ],
+    "conclusion": "The discrete result motivates a different representation, but neither representation establishes a production-ready context edge.",
+    "next": "Compare discrete and continuous context on the same corrected labels and temporal splits, fit transforms using train only and exclude query/self neighbors.",
+    "chapters": [
+      [
+        "Adaptive features",
+        "ch5/ch5-lesson-adaptive"
+      ],
+      [
+        "Strict climate rule",
+        "ch6/ch6-lesson-strict"
+      ],
+      [
+        "Continuous climate audit",
+        "ch7/ch7-lesson-r1"
+      ]
+    ],
+    "notebooks": [
+      "microstructure-01",
+      "microstructure-02",
+      "microstructure-03"
+    ]
+  },
+  {
+    "id": "04",
+    "area": "Machine learning targets",
+    "theme": "Prediction",
+    "status": "Historical output",
+    "question": "What should a market model predict?",
+    "abstract": "Distinguish whether a barrier will be hit, how large a move may be, and whether its direction can be inferred. The saved CatBoost experiments explore temporal evaluation and model diagnostics without equating statistical ranking with trading profitability.",
+    "method": [
+      [
+        "Target definition",
+        "Construct barrier-hit and movement targets; distinguish hit probability from direction conditional on a hit."
+      ],
+      [
+        "Temporal evaluation",
+        "Explore chronological folds, purging, calibration, drift and score-based selection."
+      ],
+      [
+        "Context comparison",
+        "Compare global and per-regime models, then investigate magnitude and direction separately."
+      ]
+    ],
+    "evidence": [
+      {
+        "title": "Archived barrier-hit run A",
+        "kind": "Historical output",
+        "metric": "0.6962",
+        "body": "Mean ROC-AUC over 20 saved folds; reported population standard deviation 0.0456.",
+        "refs": [
+          [
+            "ml_targets-01",
+            27
+          ]
+        ]
+      },
+      {
+        "title": "Archived barrier-hit run B",
+        "kind": "Historical output",
+        "metric": "0.6876",
+        "body": "Mean ROC-AUC over another 20-fold saved run; standard deviation 0.0432. Separate configuration or kernel history means these summaries must not be pooled.",
+        "refs": [
+          [
+            "ml_targets-01",
+            168
+          ],
+          [
+            "ml_targets-01",
+            175
+          ]
+        ]
+      },
+      {
+        "title": "Context and magnitude experiments",
+        "kind": "Implemented",
+        "body": "Per-fold regime labeling and dynamic barrier labeling are present in separate notebooks. These are distinct target and representation experiments, not evidence of a shared deployable score.",
+        "refs": [
+          [
+            "ml_targets-02",
+            8
+          ],
+          [
+            "ml_targets-03",
+            8
+          ]
+        ]
+      }
+    ],
+    "figure": {
+      "id": "ml_targets-01-175-1",
+      "caption": "Saved monthly evaluation plot from run B. Ranking metrics vary over time; this is not a profit curve."
+    },
+    "limitations": [
+      "Intermediate prediction files and original data are missing; historical scores have not been reproduced.",
+      "Different targets, prevalence, configurations and fold coverage prevent direct metric pooling.",
+      "AUC does not establish calibrated probabilities, executable returns or net economic benefit."
+    ],
+    "conclusion": "The notebooks provide useful target-design and evaluation machinery. Saved discrimination metrics are historical observations, not a trading claim.",
+    "next": "Rebuild comparable temporal experiments with declared labels and coverage, then evaluate calibration and economic utility under execution costs.",
+    "chapters": [
+      [
+        "Triple-barrier target",
+        "ch8/ch8-lesson-barrier"
+      ],
+      [
+        "Historical hit-model results",
+        "ch8/ch8-lesson-hit-results"
+      ],
+      [
+        "Regime comparisons",
+        "ch8/ch8-lesson-regime-models"
+      ]
+    ],
+    "notebooks": [
+      "ml_targets-01",
+      "ml_targets-02",
+      "ml_targets-03"
+    ]
+  },
+  {
+    "id": "05",
+    "area": "Regime-aware trading",
+    "theme": "Decision systems",
+    "status": "Incomplete",
+    "question": "How do rules, regimes and costs affect decisions?",
+    "abstract": "Translate market-state descriptions into explicit decision rules. The curated baseline implements a multi-timeframe Keltner strategy and regime gating, but retains an execution error and incomplete analysis rather than hiding them.",
+    "method": [
+      [
+        "State availability",
+        "Resample price data, construct higher-timeframe features and project only available regimes to execution time."
+      ],
+      [
+        "Trading rules",
+        "Use Keltner signals, regime conditions, stop logic and explicit execution timing."
+      ],
+      [
+        "Evaluation",
+        "Scan parameter and regime combinations with cost assumptions and inspect the resulting exposure and return metrics."
+      ]
+    ],
+    "evidence": [
+      {
+        "title": "Time availability is explicit",
+        "kind": "Implemented",
+        "body": "The baseline contains available-at timestamps, as-of state attachment and a check for future higher-timeframe leakage.",
+        "refs": [
+          [
+            "regime_backtesting-01",
+            29
+          ],
+          [
+            "regime_backtesting-01",
+            31
+          ],
+          [
+            "regime_backtesting-01",
+            34
+          ]
+        ]
+      },
+      {
+        "title": "Preserved scan failure",
+        "kind": "Historical output",
+        "metric": "KeyError: kc_lower",
+        "body": "The curated Clean Code notebook retains an error from scan_groupings_fast. The older Fast notebook output presented in the textbook is a different source and must not be represented as a successful rerun of this file.",
+        "refs": [
+          [
+            "regime_backtesting-01",
+            54
+          ]
+        ]
+      }
+    ],
+    "limitations": [
+      "Trailing analysis is unfinished, and the preserved error requires debugging.",
+      "Saved top-ranked candidates from a different notebook do not establish robustness or superiority over an ungated baseline.",
+      "Execution, fees, slippage and exposure assumptions require sensitivity tests."
+    ],
+    "conclusion": "This study demonstrates a decision-system design and records a real implementation failure. Strategy performance remains unverified.",
+    "next": "Resolve the missing Keltner column, test the signal-to-fill contract, and compare gated versus ungated rules with identical costs and fresh test periods.",
+    "chapters": [
+      [
+        "No-lookahead timeline",
+        "ch9/ch9-timing"
+      ],
+      [
+        "Historical results from the older version",
+        "ch9/ch9-results"
+      ],
+      [
+        "Research audit",
+        "ch9/ch9-audit"
+      ]
+    ],
+    "notebooks": [
+      "regime_backtesting-01"
+    ]
+  },
+  {
+    "id": "06",
+    "area": "All for One",
+    "theme": "Decision systems",
+    "status": "Synthetic checks",
+    "question": "How should a trading research system be evaluated?",
+    "abstract": "Integrate data validation, state availability, signal generation, regime gates, execution and analytics into a research pipeline. Candidate identity and walk-forward selection make the experimental workflow more explicit, while archived outputs and synthetic tests have different evidentiary roles.",
+    "method": [
+      [
+        "Data & states",
+        "Validate OHLC, build time bars, track persistence and align state availability with execution."
+      ],
+      [
+        "Signals & execution",
+        "Separate raw and filtered entries, simulate fills and costs, and retain trade and equity diagnostics."
+      ],
+      [
+        "Walk-forward",
+        "Define candidate configurations, rank eligible candidates on train, and record subsequent test-period results."
+      ]
+    ],
+    "evidence": [
+      {
+        "title": "Scoped validation",
+        "kind": "Synthetic check",
+        "metric": "6 checks",
+        "body": "The curated validation record reports six passed synthetic checks: as-of alignment, state expiration, Keltner signals, regime filters, fold generation and selection. No full price-data backtest was exercised.",
+        "refs": [
+          [
+            "all_for_one-01",
+            49
+          ],
+          [
+            "all_for_one-01",
+            51
+          ],
+          [
+            "all_for_one-02",
+            30
+          ],
+          [
+            "all_for_one-02",
+            53
+          ],
+          [
+            "all_for_one-04",
+            94
+          ],
+          [
+            "all_for_one-04",
+            95
+          ]
+        ],
+        "record": "VALIDATION.md"
+      },
+      {
+        "title": "Selection is an explicit operation",
+        "kind": "Implemented",
+        "body": "Fold generation, train candidate ranking and walk-forward execution exist as separate functions. The implementation can be inspected without claiming that all historical outputs are reproducible.",
+        "refs": [
+          [
+            "all_for_one-04",
+            27
+          ],
+          [
+            "all_for_one-04",
+            29
+          ],
+          [
+            "all_for_one-04",
+            31
+          ]
+        ]
+      },
+      {
+        "title": "Archived research does not equal a fresh run",
+        "kind": "Method audit",
+        "body": "The textbook records eight saved fold windows and a mismatch between the present candidate-grid code and saved candidate count. Persisted artifacts are missing. Review the source snapshot and execution history before interpreting the results.",
+        "refs": [
+          [
+            "all_for_one-04",
+            47
+          ],
+          [
+            "all_for_one-04",
+            54
+          ],
+          [
+            "all_for_one-04",
+            68
+          ],
+          [
+            "all_for_one-04",
+            73
+          ],
+          [
+            "all_for_one-04",
+            74
+          ]
+        ]
+      }
+    ],
+    "limitations": [
+      "Full historical experiments require excluded ETH data and persisted outputs.",
+      "Synthetic checks cover narrow behavior rather than every path or financial outcome.",
+      "Candidate selection and saved output provenance require clean execution and leakage review."
+    ],
+    "conclusion": "The main achievement is an explicit, auditable research architecture. Historical strategy results remain distinct from verified engine logic.",
+    "next": "Lock data and configuration versions, rerun all candidates and walk-forward folds, and validate costs, selection stability and benchmark comparisons.",
+    "chapters": [
+      [
+        "Data and state validation",
+        "ch10/ch10-validation"
+      ],
+      [
+        "Execution timing",
+        "ch11/ch11-timeline"
+      ],
+      [
+        "Walk-forward research audit",
+        "ch12/ch12-audit"
+      ]
+    ],
+    "notebooks": [
+      "all_for_one-01",
+      "all_for_one-02",
+      "all_for_one-03",
+      "all_for_one-04"
+    ]
+  }
+]

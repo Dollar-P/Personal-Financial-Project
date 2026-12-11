@@ -1,0 +1,988 @@
+{
+  "mode": "offline inline",
+  "configurations": [
+    {
+      "page": "archive.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "archive.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "archive.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "archive.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-01.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-01.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-01.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-01.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-02.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-02.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-02.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-02.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-03.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-03.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-03.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-03.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-04.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-04.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-04.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-04.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-05.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-05.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-05.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-05.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-06.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-06.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-06.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-06.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-07.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-07.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-07.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-07.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-08.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-08.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-08.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-08.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-09.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-09.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-09.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-09.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-10.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-10.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-10.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-10.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-11.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-11.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-11.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-11.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-12.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-12.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-12.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-12.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-13.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-13.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-13.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "chapter-13.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "experiments.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "experiments.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "experiments.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "experiments.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "index.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "index.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "index.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "index.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "knowledge.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "knowledge.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "knowledge.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "knowledge.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-behavioral-features.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-behavioral-features.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-behavioral-features.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-behavioral-features.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-execution-costs.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-execution-costs.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-execution-costs.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-execution-costs.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-market-geometry.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-market-geometry.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-market-geometry.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-market-geometry.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-regime-strategy.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-regime-strategy.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-regime-strategy.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-regime-strategy.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-temporal-leakage.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-temporal-leakage.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-temporal-leakage.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-temporal-leakage.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-trade-events.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-trade-events.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-trade-events.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-trade-events.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-triple-barrier.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-triple-barrier.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-triple-barrier.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-triple-barrier.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-walk-forward.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-walk-forward.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-walk-forward.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "lab-walk-forward.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "playground.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "playground.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "playground.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "playground.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "reading.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "reading.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "reading.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "reading.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-01.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-01.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-01.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-01.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-02.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-02.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-02.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-02.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-03.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-03.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-03.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-03.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-04.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-04.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-04.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-04.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-05.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-05.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-05.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-05.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-06.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-06.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-06.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research-06.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "research.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "textbook.html",
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "textbook.html",
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "textbook.html",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "bad": []
+    },
+    {
+      "page": "textbook.html",
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "bad": []
+    }
+  ],
+  "errors": [],
+  "failed_responses": [],
+  "journeys": []
+}

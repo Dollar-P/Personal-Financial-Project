@@ -1,0 +1,5 @@
+/* Shared accessibility polish. Reader article design remains owned by reader-visual.css. */
+:focus-visible{outline:2px solid var(--accent,#397b60);outline-offset:3px}
+main[tabindex="-1"]:focus:not(:focus-visible){outline:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+@media (pointer:coarse){.header .menu,.header #theme,.book-header .control{min-height:44px}.header nav a{min-height:44px;display:flex;align-items:center}}

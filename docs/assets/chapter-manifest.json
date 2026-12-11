@@ -1,0 +1,93 @@
+[
+  {
+    "chapter": 1,
+    "title": "Understanding TradingUni",
+    "href": "chapter-01.html",
+    "sections": 9,
+    "figures": 0
+  },
+  {
+    "chapter": 2,
+    "title": "Trade Events to Market Facts",
+    "href": "chapter-02.html",
+    "sections": 14,
+    "figures": 0
+  },
+  {
+    "chapter": 3,
+    "title": "Market Axes & Behavioral Features",
+    "href": "chapter-03.html",
+    "sections": 11,
+    "figures": 4
+  },
+  {
+    "chapter": 4,
+    "title": "Geometry & Hypothesis Testing",
+    "href": "chapter-04.html",
+    "sections": 18,
+    "figures": 2
+  },
+  {
+    "chapter": 5,
+    "title": "Microstructure & Adaptive Windows",
+    "href": "chapter-05.html",
+    "sections": 13,
+    "figures": 3
+  },
+  {
+    "chapter": 6,
+    "title": "Discrete Market Climate & Models",
+    "href": "chapter-06.html",
+    "sections": 15,
+    "figures": 6
+  },
+  {
+    "chapter": 7,
+    "title": "Continuous Market Climate",
+    "href": "chapter-07.html",
+    "sections": 17,
+    "figures": 12
+  },
+  {
+    "chapter": 8,
+    "title": "Machine Learning Targets & Experiments",
+    "href": "chapter-08.html",
+    "sections": 19,
+    "figures": 13
+  },
+  {
+    "chapter": 9,
+    "title": "Regime-Based Trading Baseline",
+    "href": "chapter-09.html",
+    "sections": 16,
+    "figures": 3
+  },
+  {
+    "chapter": 10,
+    "title": "All for One · Data & State Engines",
+    "href": "chapter-10.html",
+    "sections": 19,
+    "figures": 0
+  },
+  {
+    "chapter": 11,
+    "title": "All for One · Signals, Execution & Analytics",
+    "href": "chapter-11.html",
+    "sections": 25,
+    "figures": 0
+  },
+  {
+    "chapter": 12,
+    "title": "All for One · Experiments & Walk-Forward",
+    "href": "chapter-12.html",
+    "sections": 25,
+    "figures": 12
+  },
+  {
+    "chapter": 13,
+    "title": "What Did TradingUni Actually Teach Us?",
+    "href": "chapter-13.html",
+    "sections": 21,
+    "figures": 15
+  }
+]
