@@ -43,7 +43,11 @@ try:
         for theme in ['light','dark']:
             p.evaluate('(t)=>document.documentElement.dataset.theme=t',theme)
             for width in [1440,390]:
-                p.set_viewport_size({'width':width,'height':900});r=p.evaluate(scan);results.append({'page':f.name,'theme':theme,'width':width,'overflow':r['overflow'],'bad':r['out']})
+                p.set_viewport_size({'width':width,'height':900});r=p.evaluate(scan)
+                # Diagnose overflowing elements without weakening the zero-overflow gate.
+                suspects=p.evaluate('''()=>Array.from(document.querySelectorAll('body *')).filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&r.right>innerWidth+0.5&&!e.closest('svg,canvas')&&!e.parentElement?.closest('.tu-scroll,.tu-table-wrap,pre')}).slice(0,30).map(e=>({tag:e.tagName,id:e.id,cls:typeof e.className==='string'?e.className:'',right:Math.round(e.getBoundingClientRect().right),text:e.textContent.trim().slice(0,140)}))''') if r['overflow']>0 else []
+                results.append({'page':f.name,'theme':theme,'width':width,'overflow':r['overflow'],'bad':r['out'],'overflow_candidates':suspects})
+                if suspects:print('Overflow candidates:',f.name,theme,width,suspects,flush=True)
         if f.name=='index.html':
             p.locator('.menu').click();assert p.locator('#nav a[href="knowledge.html"]').is_visible();p.keyboard.press('Escape');assert p.locator('.menu').get_attribute('aria-expanded')=='false';assert p.locator('.menu').evaluate('e=>document.activeElement===e')
         p.close();print(f.name,[(r['theme'],r['width'],len(r['bad']),r['overflow']) for r in results[-4:]],flush=True)

@@ -55,3 +55,8 @@
 :is(.book-page,.reference-reader) article.page :is(.tu-timeline .tick:not(.known),.tu-clock:not(.active):not(.expired)){background:var(--panel);color:var(--ink);border-color:var(--edge)}
 :is(.book-page,.reference-reader) article.page .tu-section>details{background:var(--panel);color:var(--ink);border-color:var(--edge)}
 :is(.book-page,.reference-reader) article.page .tu-section>details>summary{color:var(--strong)}
+
+/* V4.6.1: source paths must wrap on narrow readers, including wider CI fonts.
+   Keep the complete reference selectable; do not hide page overflow. */
+:is(.book-page,.reference-reader) article.page :is(.tu-sourcebox,.tu-source,.tu-provenance){min-width:0;max-width:100%;overflow-wrap:anywhere;word-break:normal}
+:is(.book-page,.reference-reader) article.page :is(.tu-sourcebox,.tu-source,.tu-provenance) :is(b,strong,a,code,span){overflow-wrap:anywhere;white-space:normal;word-break:normal}
