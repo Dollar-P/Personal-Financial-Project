@@ -1,6 +1,6 @@
 # TradingUni
 
-**Live Website — [Read the Interactive Research Textbook (V2.2)](https://dollar-p.github.io/Personal-Financial-Project/)**  
+**Live Website — [Explore TradingUni Research Laboratory (V4)](https://dollar-p.github.io/Personal-Financial-Project/)**  
 https://dollar-p.github.io/Personal-Financial-Project/
 
 **A quantitative research journey through market microstructure, machine learning, and regime-aware trading.**
@@ -15,13 +15,13 @@ This repository is a **curated research archive and educational project—not a 
 
 | Start here | What you'll find |
 |---|---|
-| **[Interactive Research Textbook V2.2](https://dollar-p.github.io/Personal-Financial-Project/)** | Self-contained Thai-language textbook, 13 chapters, formulas, source-linked code walkthroughs, interactive examples, and notebook figures. |
+| **[Interactive Research Textbook](https://dollar-p.github.io/Personal-Financial-Project/reading.html)** | Thai-language textbook, 13 chapters, formulas, source-linked code walkthroughs, interactive examples, and notebook figures. |
 | [13-chapter reading guide](docs/READING_PATH.md) | Recommended path through the research notebooks. |
 | [Research process](docs/RESEARCH_PROCESS.md) | Questions, methods, and relationships visible in the source. |
 | [Evidence and limitations](docs/EVIDENCE_AND_LIMITATIONS.md) | What the historical results and available validation can—and cannot—establish. |
 | [คู่มือโครงการภาษาไทย](docs/PROJECT_GUIDE_TH.md) | Thai-language overview of the curated notebooks. |
 
-**Viewing the textbook:** Open the [live website](https://dollar-p.github.io/Personal-Financial-Project/), or download `docs/index.html` to read the self-contained textbook offline. GitHub's repository file viewer cannot render this large HTML document as a webpage. See [Publishing & GitHub Pages](docs/PUBLISHING.md).
+**Viewing the textbook:** Open the [live website](https://dollar-p.github.io/Personal-Financial-Project/) or serve the complete `docs/` directory locally with `python -m http.server 8000 --directory docs`. The V4.3 textbook starts at `docs/reading.html`, with 13 independent chapter pages. The complete original reader remains `docs/textbook.html` for archive and source routes. Keep all local assets beside them. See [Publishing & GitHub Pages](docs/PUBLISHING.md).
 
 ## Research map
 
@@ -71,7 +71,7 @@ This repository is a **curated research archive and educational project—not a 
 - **Walk-forward:** All for One includes historical candidate-selection and walk-forward results, but saved performance is not a new independent reproduction, and the selection procedure still requires careful bias and execution review.
 - **Code checks:** Six original synthetic tests cover selected alignment, state, signal, filter, fold-generation, and candidate-selection logic. They do **not** validate trading profitability.
 
-For context, source locations, methodological caveats, and detailed explanations, read the [textbook](docs/index.html), particularly its **Research Integrity**, **Chapter 4**, **Chapter 6**, **Chapter 12**, and **Chapter 13** sections.
+For context, source locations, methodological caveats, and detailed explanations, read the [textbook](docs/textbook.html), particularly its **Research Integrity**, **Chapter 4**, **Chapter 6**, **Chapter 12**, and **Chapter 13** sections.
 
 ## Research Textbook — 13 chapters
 
@@ -79,19 +79,19 @@ The textbook is primarily in **Thai** with English technical terms, Python ident
 
 | Part | Chapter | Topic |
 |---|---|---|
-| Foundations | [01](docs/index.html#ch1) | Understanding TradingUni |
-| Foundations | [02](docs/index.html#ch2) | Trade Events → Market Facts |
-| Foundations | [03](docs/index.html#ch3) | Market Axes & Behavioral Features |
-| Foundations | [04](docs/index.html#ch4) | Geometry & Hypothesis Testing |
-| Microstructure | [05](docs/index.html#ch5) | Adaptive Windows |
-| Microstructure | [06](docs/index.html#ch6) | Discrete Market Climate |
-| Microstructure | [07](docs/index.html#ch7) | Continuous Market Climate |
-| ML | [08](docs/index.html#ch8) | Targets, Models & Experiments |
-| Trading | [09](docs/index.html#ch9) | Regime-Based Trading Baseline |
-| Trading | [10](docs/index.html#ch10) | All for One: Data & State Engines |
-| Trading | [11](docs/index.html#ch11) | All for One: Signals, Execution & Analytics |
-| Trading | [12](docs/index.html#ch12) | All for One: Experiments & Walk-Forward |
-| Synthesis | [13](docs/index.html#ch13) | What Did TradingUni Actually Teach Us? |
+| Foundations | [01](docs/chapter-01.html) | Understanding TradingUni |
+| Foundations | [02](docs/chapter-02.html) | Trade Events → Market Facts |
+| Foundations | [03](docs/chapter-03.html) | Market Axes & Behavioral Features |
+| Foundations | [04](docs/chapter-04.html) | Geometry & Hypothesis Testing |
+| Microstructure | [05](docs/chapter-05.html) | Adaptive Windows |
+| Microstructure | [06](docs/chapter-06.html) | Discrete Market Climate |
+| Microstructure | [07](docs/chapter-07.html) | Continuous Market Climate |
+| ML | [08](docs/chapter-08.html) | Targets, Models & Experiments |
+| Trading | [09](docs/chapter-09.html) | Regime-Based Trading Baseline |
+| Trading | [10](docs/chapter-10.html) | All for One: Data & State Engines |
+| Trading | [11](docs/chapter-11.html) | All for One: Signals, Execution & Analytics |
+| Trading | [12](docs/chapter-12.html) | All for One: Experiments & Walk-Forward |
+| Synthesis | [13](docs/chapter-13.html) | What Did TradingUni Actually Teach Us? |
 
 The website also contains a searchable **Feature Encyclopedia**, **Models & Algorithms**, **Architecture Explorer**, **Evidence Explorer**, **Mathematical Reference**, and **Source Browser**.
 
@@ -101,7 +101,9 @@ The website also contains a searchable **Feature Encyclopedia**, **Models & Algo
 .
 ├── README.md
 ├── docs/
-│   ├── index.html               # Self-contained interactive textbook (V2.2)
+│   ├── index.html               # Research laboratory landing page (V4)
+│   ├── textbook.html            # Original interactive reader
+│   ├── assets/                  # Shared website and reader assets
 │   ├── .nojekyll                # Publish the HTML unchanged with GitHub Pages
 │   ├── PUBLISHING.md           # Instructions for publishing and updating
 │   ├── READING_PATH.md
@@ -172,3 +174,11 @@ This repository is **not financial advice**. No strategy's future profitability 
 ---
 
 **TradingUni** · Independent quantitative research · Historical notebooks, transparent evidence, and ongoing methodological improvement.
+
+## V4.5 Knowledge Explorer
+
+The [Research Knowledge System](https://dollar-p.github.io/Personal-Financial-Project/knowledge.html) is included in V4.5 for deployment. See [Knowledge V4.5](docs/KNOWLEDGE_V4_5.md) for graph semantics and build instructions. The explorer connects the original research records without claiming empirical validation or causal lineage. The live link requires publishing this version first.
+
+## V4.6 — Production quality release candidate
+
+The repository contains the complete redesigned TradingUni V4 website (35 pages), with production metadata, accessibility improvements, performance budgets, and pre-merge quality checks. See [Production release checklist](docs/PRODUCTION_V4_6.md) and [Publishing](docs/PUBLISHING.md). Local HTTP asset checks and offline Chromium rendering passed; real HTTP browser navigation, CI execution on GitHub and live publication remain pending. The existing Pages URL only reflects V4.6 after deployment.

@@ -20,3 +20,7 @@ venv/
 *.zip
 .DS_Store
 Thumbs.db
+
+# Local website QA outputs (curated release reports are in quality_reports/).
+/production-browser-report.json
+/production-assets-report.txt

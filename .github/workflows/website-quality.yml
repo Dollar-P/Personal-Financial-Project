@@ -1,0 +1,56 @@
+name: Website quality
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  release-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install website test dependencies
+        run: |
+          python -m pip install -r requirements-website.txt
+          python -m playwright install --with-deps chromium
+      - name: Static and provenance checks
+        run: |
+          python scripts/check_repository.py
+          python scripts/check_website.py
+          python scripts/check_textbook.py
+          python scripts/check_knowledge.py
+          python scripts/check_knowledge_navigation.py
+          node scripts/check_laboratory_math.cjs
+          python scripts/check_production.py > production-assets-report.txt
+      - name: Rebuild consistency
+        run: |
+          python scripts/build_research.py
+          python scripts/build_textbook.py
+          python scripts/build_laboratory.py
+          python scripts/build_knowledge.py
+          git diff --exit-code -- docs
+      - name: Real HTTP browser integration
+        run: python scripts/check_production_browser.py --report production-browser-report.json
+      - name: Interaction regressions
+        run: |
+          export CHROMIUM_PATH=$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')
+          python scripts/check_knowledge_browser.py
+          python scripts/check_laboratory_browser.py
+          python scripts/check_knowledge_navigation_browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: website-quality-reports
+          path: |
+            production-assets-report.txt
+            production-browser-report.json
+          if-no-files-found: ignore

@@ -1,0 +1,213 @@
+PASS 35 pages, 34 sitemap URLs, accessible form names/skip links and 159 real local HTTP responses (byte matched).
+[
+  {
+    "page": "archive.html",
+    "html_bytes": 7630,
+    "direct_local_asset_bytes": 13666,
+    "direct_assets": 5
+  },
+  {
+    "page": "chapter-01.html",
+    "html_bytes": 47342,
+    "direct_local_asset_bytes": 75509,
+    "direct_assets": 11
+  },
+  {
+    "page": "chapter-02.html",
+    "html_bytes": 90757,
+    "direct_local_asset_bytes": 90738,
+    "direct_assets": 12
+  },
+  {
+    "page": "chapter-03.html",
+    "html_bytes": 70339,
+    "direct_local_asset_bytes": 232574,
+    "direct_assets": 16
+  },
+  {
+    "page": "chapter-04.html",
+    "html_bytes": 68515,
+    "direct_local_asset_bytes": 116831,
+    "direct_assets": 14
+  },
+  {
+    "page": "chapter-05.html",
+    "html_bytes": 80856,
+    "direct_local_asset_bytes": 255139,
+    "direct_assets": 15
+  },
+  {
+    "page": "chapter-06.html",
+    "html_bytes": 80620,
+    "direct_local_asset_bytes": 789733,
+    "direct_assets": 17
+  },
+  {
+    "page": "chapter-07.html",
+    "html_bytes": 91551,
+    "direct_local_asset_bytes": 589025,
+    "direct_assets": 23
+  },
+  {
+    "page": "chapter-08.html",
+    "html_bytes": 83894,
+    "direct_local_asset_bytes": 476314,
+    "direct_assets": 24
+  },
+  {
+    "page": "chapter-09.html",
+    "html_bytes": 72650,
+    "direct_local_asset_bytes": 467576,
+    "direct_assets": 15
+  },
+  {
+    "page": "chapter-10.html",
+    "html_bytes": 74748,
+    "direct_local_asset_bytes": 115344,
+    "direct_assets": 12
+  },
+  {
+    "page": "chapter-11.html",
+    "html_bytes": 82293,
+    "direct_local_asset_bytes": 120603,
+    "direct_assets": 12
+  },
+  {
+    "page": "chapter-12.html",
+    "html_bytes": 172882,
+    "direct_local_asset_bytes": 1487710,
+    "direct_assets": 24
+  },
+  {
+    "page": "chapter-13.html",
+    "html_bytes": 78250,
+    "direct_local_asset_bytes": 1944551,
+    "direct_assets": 27
+  },
+  {
+    "page": "experiments.html",
+    "html_bytes": 5495,
+    "direct_local_asset_bytes": 13666,
+    "direct_assets": 5
+  },
+  {
+    "page": "index.html",
+    "html_bytes": 6742,
+    "direct_local_asset_bytes": 13666,
+    "direct_assets": 5
+  },
+  {
+    "page": "knowledge.html",
+    "html_bytes": 6064,
+    "direct_local_asset_bytes": 1317217,
+    "direct_assets": 8
+  },
+  {
+    "page": "lab-behavioral-features.html",
+    "html_bytes": 5806,
+    "direct_local_asset_bytes": 44629,
+    "direct_assets": 8
+  },
+  {
+    "page": "lab-execution-costs.html",
+    "html_bytes": 5892,
+    "direct_local_asset_bytes": 44629,
+    "direct_assets": 8
+  },
+  {
+    "page": "lab-market-geometry.html",
+    "html_bytes": 5904,
+    "direct_local_asset_bytes": 44629,
+    "direct_assets": 8
+  },
+  {
+    "page": "lab-regime-strategy.html",
+    "html_bytes": 5940,
+    "direct_local_asset_bytes": 44629,
+    "direct_assets": 8
+  },
+  {
+    "page": "lab-temporal-leakage.html",
+    "html_bytes": 5757,
+    "direct_local_asset_bytes": 44629,
+    "direct_assets": 8
+  },
+  {
+    "page": "lab-trade-events.html",
+    "html_bytes": 5742,
+    "direct_local_asset_bytes": 44629,
+    "direct_assets": 8
+  },
+  {
+    "page": "lab-triple-barrier.html",
+    "html_bytes": 5812,
+    "direct_local_asset_bytes": 44629,
+    "direct_assets": 8
+  },
+  {
+    "page": "lab-walk-forward.html",
+    "html_bytes": 5938,
+    "direct_local_asset_bytes": 44629,
+    "direct_assets": 8
+  },
+  {
+    "page": "playground.html",
+    "html_bytes": 8935,
+    "direct_local_asset_bytes": 44629,
+    "direct_assets": 8
+  },
+  {
+    "page": "reading.html",
+    "html_bytes": 7727,
+    "direct_local_asset_bytes": 15830,
+    "direct_assets": 7
+  },
+  {
+    "page": "research-01.html",
+    "html_bytes": 9851,
+    "direct_local_asset_bytes": 19568,
+    "direct_assets": 6
+  },
+  {
+    "page": "research-02.html",
+    "html_bytes": 9283,
+    "direct_local_asset_bytes": 19568,
+    "direct_assets": 6
+  },
+  {
+    "page": "research-03.html",
+    "html_bytes": 11833,
+    "direct_local_asset_bytes": 33586,
+    "direct_assets": 7
+  },
+  {
+    "page": "research-04.html",
+    "html_bytes": 10674,
+    "direct_local_asset_bytes": 33738,
+    "direct_assets": 7
+  },
+  {
+    "page": "research-05.html",
+    "html_bytes": 9084,
+    "direct_local_asset_bytes": 19568,
+    "direct_assets": 6
+  },
+  {
+    "page": "research-06.html",
+    "html_bytes": 11975,
+    "direct_local_asset_bytes": 19568,
+    "direct_assets": 6
+  },
+  {
+    "page": "research.html",
+    "html_bytes": 9927,
+    "direct_local_asset_bytes": 20628,
+    "direct_assets": 7
+  },
+  {
+    "page": "textbook.html",
+    "html_bytes": 4385046,
+    "direct_local_asset_bytes": 5423851,
+    "direct_assets": 100
+  }
+]
